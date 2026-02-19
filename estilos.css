@@ -1,0 +1,202 @@
+/* Reset global - elimina márgenes y rellenos predeterminados */
+* {
+    margin: 0; /* Elimina márgenes por defecto en todos los elementos */
+    padding: 0; /* Elimina espacios internos por defecto en todos los elementos */
+    box-sizing: border-box; /* Incluye padding y border en el cálculo del tamaño total */
+}
+/* Estilos del cuerpo - gradiente de fondo y fuente */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define la fuente principal */
+    line-height: 1.6; /* Establece la altura de línea para mejor legibilidad */
+    color: #2a3642; /* Color de texto oscuro */
+    background: linear-gradient(135deg, #000000 0%, #00d4fa 100%); /* Gradiente de fondo negro a cian */
+    min-height: 100vh; /* Altura mínima igual a la ventana */
+    padding: 30px 20px; /* Espaciado interno superior/inferior e izquierdo/derecho */
+}
+
+/* Contenedor principal del curriculum */
+.contenedor {
+    max-width: 900px; /* Ancho máximo del contenedor */
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+    background-color: white; /* Fondo blanco */
+    padding: 0; /* Sin espaciado interno */
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3); /* Sombra suave alrededor del contenedor */
+    border-radius: 12px; /* Esquinas redondeadas */
+    overflow: hidden; /* Oculta contenido que sobresale */
+}
+
+/* Encabezado con nombre e información de contacto */
+header {
+    background: linear-gradient(135deg, #000000 0%, #000000 100%); /* Fondo gradiente negro */
+    color: white; /* Texto blanco */
+    padding: 40px; /* Espaciado interno */
+    display: flex; /* Uso de flexbox para alineación */
+    align-items: center; /* Alinea verticalmente al centro */
+    justify-content: space-between; /* Distribuye elementos con espacio entre ellos */
+    gap: 30px; /* Espacio entre elementos flex */
+}
+
+/* Título principal del nombre */
+h1 {
+    font-size: 36px; /* Tamaño de fuente grande */
+    color: white; /* Color blanco */
+    margin-bottom: 10px; /* Espacio inferior */
+    font-weight: 700; /* Texto bold/negrita */
+}
+
+/* Estilos para la información de contacto */
+.informacion-contacto {
+    font-size: 13px; /* Tamaño de fuente pequeño */
+    color: rgba(255,255,255,0.9); /* Color blanco con ligera transparencia */
+    line-height: 1.8; /* Altura de línea aumentada */
+}
+
+/* Párrafos dentro de información de contacto */
+.informacion-contacto p {
+    margin-bottom: 5px; /* Espacio inferior pequeño entre párrafos */
+}
+
+/* Contenedor del lado izquierdo del encabezado */
+.encabezado-izquierda {
+    flex: 1; /* Ocupa el espacio disponible */
+    text-align: left; /* Alinea el texto a la izquierda */
+}
+
+/* Contenedor para la foto de perfil */
+.contenedor-foto-perfil {
+    flex-shrink: 0; /* Evita que se encoja */
+}
+
+/* Foto de perfil circular */
+.foto-perfil {
+    width: 140px; /* Ancho de la imagen */
+    height: 140px; /* Alto de la imagen */
+    border-radius: 50%; /* Hace la imagen circular */
+    object-fit: cover; /* Ajusta la imagen al tamaño sin distorsionar */
+    border: 5px solid white; /* Borde blanco alrededor */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2); /* Sombra suave */
+}
+
+/* Secciones del curriculum */
+section {
+    padding: 30px 40px; /* Espaciado interno */
+    border-bottom: 1px solid #ecf0f1; /* Línea separadora inferior gris claro */
+}
+
+/* Última sección sin borde inferior */
+section:last-of-type {
+    border-bottom: none; /* Elimina el borde de la última sección */
+}
+
+/* Títulos de secciones (h2) */
+h2 {
+    font-size: 22px; /* Tamaño de fuente mediano-grande */
+    color: #000000; /* Color negro */
+    border-left: 5px solid #000000; /* Línea negra a la izquierda */
+    padding-left: 15px; /* Espacio entre línea y texto */
+    margin-bottom: 20px; /* Espacio inferior */
+    font-weight: 700; /* Texto bold */
+}
+
+/* Tarjetas de experiencia laboral y educación */
+.trabajo, .educacion {
+    margin-bottom: 25px; /* Espacio inferior */
+    padding: 20px; /* Espaciado interno */
+    background-color: #f8f9fa; /* Fondo gris muy claro */
+    border-radius: 8px; /* Esquinas ligeramente redondeadas */
+    border-left: 4px solid #000000; /* Línea negra a la izquierda */
+    transition: all 0.3s ease; /* Transición suave para efectos */
+}
+
+/* Efecto al pasar el ratón sobre trabajo y educación */
+.trabajo:hover, .educacion:hover {
+    transform: translateX(5px); /* Mueve el elemento 5px a la derecha */
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.1); /* Añade sombra interactiva */
+}
+
+/* Títulos de empleos y grados académicos */
+.titulo-trabajo, .grado {
+    font-weight: 700; /* Texto bold */
+    color: #000000; /* Color negro */
+    font-size: 16px; /* Tamaño de fuente */
+    margin-bottom: 5px; /* Espacio inferior pequeño */
+}
+
+/* Nombre de empresa y escuela */
+.empresa, .escuela {
+    color: #17276b; /* Color azul oscuro */
+    font-style: italic; /* Texto en cursiva */
+    font-size: 14px; /* Tamaño de fuente pequeño */
+    margin-bottom: 8px; /* Espacio inferior */
+}
+
+/* Fechas de empleos y educación */
+.fecha {
+    color: #95a5a6; /* Color gris */
+    font-size: 12px; /* Tamaño de fuente muy pequeño */
+    margin-bottom: 12px; /* Espacio inferior */
+}
+
+/* Listas dentro de trabajo y educación */
+.trabajo ul, .educacion ul {
+    margin-left: 20px; /* Indentación de listas */
+    margin-top: 10px; /* Espacio superior */
+}
+
+/* Listas generales */
+ul {
+    margin-left: 0; /* Sin margen izquierdo */
+}
+
+/* Elementos de listas */
+li {
+    margin-bottom: 8px; /* Espacio inferior entre elementos */
+    color: #000000; /* Color de texto negro */
+}
+
+/* Tarjetas de habilidades */
+.habilidad {
+    padding: 15px 20px; /* Espaciado interno */
+    margin-bottom: 12px; /* Espacio inferior */
+    background-color: #f8f9fa; /* Fondo gris muy claro */
+    border-radius: 6px; /* Esquinas ligeramente redondeadas */
+    border-left: 4px solid #000000; /* Línea negra a la izquierda */
+    transition: all 0.3s ease; /* Transición suave para efectos */
+}
+
+.habilidad strong {
+    color: #000000; /* Color negro para texto importante */
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .encabezado-izquierda {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .foto-perfil {
+        width: 120px;
+        height: 120px;
+    }
+
+    .contenedor {
+        padding: 0;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
